@@ -1,0 +1,10 @@
+.DS_Store
+
+# Local Google Cloud SQL proxy binary; install/download locally when needed.
+server/cloud_sql_proxy
+
+# Environment files and local overrides
+.env
+.env.*
+local.properties
+
